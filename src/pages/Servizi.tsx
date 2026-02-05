@@ -4,11 +4,17 @@ import { SERVICES } from "@/config/siteConfig";
 import serviceGeneral from "@/assets/service-general.jpg";
 import serviceImplants from "@/assets/service-implants.jpg";
 import serviceOrthodontics from "@/assets/service-orthodontics.jpg";
+import serviceSbiancamentoDentale from "@/assets/IgienePrevenzione.png";
+import serviceEndodonzia from "@/assets/Parodontologia.png";
+import serviceProtesiDentarie from "@/assets/ProtesiDentali.png";
 
 const serviceImages: Record<string, string> = {
   "service-general": serviceGeneral,
   "service-implants": serviceImplants,
   "service-orthodontics": serviceOrthodontics,
+  "ProtesiDentali.png": serviceProtesiDentarie,
+  "IgienePrevenzione.png": serviceSbiancamentoDentale,
+  "Parodontologia.png": serviceEndodonzia,
 };
 
 const Servizi = () => {
@@ -25,7 +31,7 @@ const Servizi = () => {
               Cure Odontoiatriche Complete
             </h1>
             <p className="text-muted-foreground max-w-2xl mx-auto text-lg">
-              Offriamo una gamma completa di trattamenti dentali per tutta la famiglia, 
+              Offriamo una gamma completa di trattamenti dentali per tutta la famiglia,
               utilizzando tecnologie moderne e metodiche all'avanguardia.
             </p>
           </AnimatedSection>
@@ -42,9 +48,8 @@ const Servizi = () => {
                 animation="slide-up"
                 delay={index * 50}
               >
-                <div className={`grid grid-cols-1 lg:grid-cols-2 gap-8 items-center ${
-                  index % 2 === 1 ? "lg:flex-row-reverse" : ""
-                }`}>
+                <div className={`grid grid-cols-1 lg:grid-cols-2 gap-8 items-center ${index % 2 === 1 ? "lg:flex-row-reverse" : ""
+                  }`}>
                   <div className={index % 2 === 1 ? "lg:order-2" : ""}>
                     <div className="rounded-xl overflow-hidden shadow-lg">
                       <img
@@ -54,7 +59,7 @@ const Servizi = () => {
                       />
                     </div>
                   </div>
-                  
+
                   <div className={index % 2 === 1 ? "lg:order-1" : ""}>
                     <div className="flex flex-wrap gap-2 mb-4">
                       {service.tags.map((tag) => (
@@ -69,7 +74,7 @@ const Servizi = () => {
                     <p className="text-muted-foreground leading-relaxed text-lg">
                       {service.description}
                     </p>
-                    
+
                     {/* Decorative line */}
                     <div className="mt-6 w-16 h-0.5 bg-accent" />
                   </div>

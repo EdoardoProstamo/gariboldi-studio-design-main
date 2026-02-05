@@ -5,11 +5,17 @@ import { SERVICES } from "@/config/siteConfig";
 import serviceGeneral from "@/assets/service-general.jpg";
 import serviceImplants from "@/assets/service-implants.jpg";
 import serviceOrthodontics from "@/assets/service-orthodontics.jpg";
+import serviceSbiancamentoDentale from "@/assets/IgienePrevenzione.png";
+import serviceEndodonzia from "@/assets/Parodontologia.png";
+import serviceProtesiDentarie from "@/assets/ProtesiDentali.png";
 
 const serviceImages: Record<string, string> = {
   "service-general": serviceGeneral,
   "service-implants": serviceImplants,
   "service-orthodontics": serviceOrthodontics,
+  "ProtesiDentali.png": serviceProtesiDentarie,
+  "IgienePrevenzione.png": serviceSbiancamentoDentale,
+  "Parodontologia.png": serviceEndodonzia,
 };
 
 export function ServicesSection() {
@@ -26,7 +32,7 @@ export function ServicesSection() {
             Cure Odontoiatriche Complete
           </h2>
           <p className="text-muted-foreground max-w-2xl mx-auto">
-            Offriamo una gamma completa di trattamenti dentali per tutta la famiglia, 
+            Offriamo una gamma completa di trattamenti dentali per tutta la famiglia,
             utilizzando tecnologie moderne e metodiche all'avanguardia.
           </p>
         </AnimatedSection>

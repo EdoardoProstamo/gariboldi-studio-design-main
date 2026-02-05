@@ -60,21 +60,21 @@ export const SERVICES = [
     title: "Igiene e Prevenzione",
     description: "Pulizia professionale, sbiancamento e programmi di prevenzione personalizzati.",
     tags: ["Pulizia dentale", "Sbiancamento", "Fluoroprofilassi"],
-    image: "service-general",
+    image: "IgienePrevenzione.png",
   },
   {
     id: "protesi",
     title: "Protesi Dentali",
     description: "Corone, ponti e protesi mobili per ripristinare funzionalità ed estetica del sorriso.",
     tags: ["Corone", "Ponti", "Protesi mobili"],
-    image: "service-implants",
+    image: "ProtesiDentali.png",
   },
   {
     id: "parodontologia",
     title: "Parodontologia",
     description: "Cura delle gengive e dei tessuti di supporto dei denti per prevenire la perdita dentale.",
     tags: ["Gengivite", "Parodontite", "Chirurgia parodontale"],
-    image: "service-general",
+    image: "Parodontologia.png",
   },
 ] as const;
 
