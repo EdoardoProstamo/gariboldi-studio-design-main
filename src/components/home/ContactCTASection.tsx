@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 import { Phone, MapPin, ArrowRight } from "lucide-react";
 import { AnimatedSection } from "../AnimatedSection";
 import { SITE_CONFIG } from "@/config/siteConfig";
-import ctaImage from "@/assets/cta-entrance.jpg";
+import ctaImage from "@/assets/StudioDentistico.png";
 
 export function ContactCTASection() {
   return (
@@ -18,7 +18,7 @@ export function ContactCTASection() {
               Prenota la Tua Visita
             </h2>
             <p className="text-muted-foreground mb-8 leading-relaxed">
-              Siamo a disposizione per rispondere alle tue domande e fissare un appuntamento. 
+              Siamo a disposizione per rispondere alle tue domande e fissare un appuntamento.
               Il nostro team ti accoglierà in un ambiente moderno e confortevole.
             </p>
 
@@ -39,7 +39,7 @@ export function ContactCTASection() {
                 </div>
                 <div>
                   <p className="font-medium text-foreground">Telefono</p>
-                  <a 
+                  <a
                     href={`tel:${SITE_CONFIG.phone}`}
                     className="text-accent hover:underline"
                   >
